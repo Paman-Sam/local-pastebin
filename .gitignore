@@ -1,0 +1,6 @@
+node_modules/
+pastes.db
+pastes.db-shm
+pastes.db-wal
+.env
+*.log
